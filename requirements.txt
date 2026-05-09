@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+mediapipe
+numpy
+deepface
+faiss-cpu
+scikit-learn
+pandas
+Pillow
+tf-keras
+plotly

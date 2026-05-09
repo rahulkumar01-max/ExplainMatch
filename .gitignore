@@ -1,0 +1,31 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Models
+# We ignore the local dataset and vector DB so we don't accidentally push hundreds of MBs to GitHub
+data/lfw/
+data/*.tgz
+data/*.bin
+data/*.pkl
+data/*.csv
+models/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
